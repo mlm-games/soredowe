@@ -1840,6 +1840,7 @@ fn navigation_rail(selected: usize, update_count: usize, actions: [Rc<dyn Fn()>;
             item_spacing: SPACE_2,
             indicator_width: Dp(48.0),
             indicator_height: Dp(32.0),
+            always_show_label: true,
         },
     )
 }
@@ -1861,7 +1862,7 @@ fn navigation_bar(selected: usize, update_count: usize, actions: [Rc<dyn Fn()>; 
                         Icon(Symbols::SYSTEM_UPDATE_ALT)
                             .size(Sp(21.0))
                             .single_line(),
-                        Box(Modifier::new().absolute().offset(
+                        Box(Modifier::new().absolute().inset(
                             Some(Dp(12.0)),
                             Some(Dp(0.0)),
                             None,
@@ -1903,6 +1904,7 @@ fn navigation_bar(selected: usize, update_count: usize, actions: [Rc<dyn Fn()>; 
             item_spacing: SPACE_2,
             indicator_width: Dp(56.0),
             indicator_height: Dp(30.0),
+            always_show_label: true,
         },
     )
 }

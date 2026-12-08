@@ -254,7 +254,7 @@ impl Store {
                         material3::Snackbar(
                             msg.clone(),
                             None,
-                            Modifier::new().absolute().offset(
+                            Modifier::new().absolute().inset(
                                 Some(Dp(16.0)),
                                 None,
                                 Some(Dp(16.0)),
