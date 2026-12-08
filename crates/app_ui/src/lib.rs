@@ -732,7 +732,7 @@ fn activity_panel(store: &Rc<Store>, s: &AppState) -> View {
             CircularProgressIndicator(
                 None,
                 CircularProgressIndicatorConfig {
-                    modifier: Modifier::new().size(Dp(24.0), Dp(24.0)),
+                    modifier: Modifier::new().size(Dp(24.0), Dp(24.0)).key(7101),
                     color: accent(),
                     track_color: accent_bg(),
                     ..Default::default()
@@ -771,6 +771,7 @@ fn activity_panel(store: &Rc<Store>, s: &AppState) -> View {
             Box(Modifier::new().flex_grow(1.0)).child(LinearProgressIndicator(
                 s.progress_pct,
                 LinearProgressIndicatorConfig {
+                    modifier: Modifier::new().key(7102),
                     color: accent(),
                     track_color: accent_bg(),
                     ..Default::default()
@@ -1036,7 +1037,7 @@ fn detail_loading() -> View {
         CircularProgressIndicator(
             None,
             CircularProgressIndicatorConfig {
-                modifier: Modifier::new().size(Dp(30.0), Dp(30.0)),
+                modifier: Modifier::new().size(Dp(30.0), Dp(30.0)).key(7103),
                 color: accent(),
                 track_color: accent_bg(),
                 ..Default::default()
