@@ -639,7 +639,6 @@ fn results_list(store: &Rc<Store>, s: &AppState) -> View {
 
     LazyColumn(
         results,
-        LIST_ITEM_HEIGHT,
         |pkg: &PackageSummary| {
             let mut hash = 17_u64;
             for byte in pkg.id.name.bytes() {
